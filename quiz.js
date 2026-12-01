@@ -1,23 +1,24 @@
+
 const quizQuestions = [
     {
-        question: "What is the capital of France?",
-        answer: "paris"
+        question: "Which is the largest ocean in the world?",
+        answer: "pacific ocean"
     },
     {
-        question: "Which planet is known as the Red Planet?",
-        answer: "mars"
+        question: "What is the chemical symbol of Gold?",
+        answer: "au"
     },
     {
-        question: "What is 5 + 7?",
+        question: "Who invented the World Wide Web?",
+        answer: "tim berners-lee"
+    },
+    {
+        question: "Which country is known as the Land of the Rising Sun?",
+        answer: "japan"
+    },
+    {
+        question: "What is the square root of 144?",
         answer: "12"
-    },
-    {
-        question: "Who is known as the Father of Computers?",
-        answer: "charles babbage"
-    },
-    {
-        question: "Which language is used to add interactivity to web pages?",
-        answer: "javascript"
     }
 ];
 
